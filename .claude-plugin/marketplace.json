@@ -1,0 +1,12 @@
+{
+  "name": "direct-funnel",
+  "owner": { "name": "YanaZlata" },
+  "plugins": [
+    {
+      "name": "direct-funnel",
+      "version": "0.1.0",
+      "source": "./",
+      "description": "Конструктор воронки продаж услуг: оффер → вирусный контент → лидмагнит → бот-тексты"
+    }
+  ]
+}
